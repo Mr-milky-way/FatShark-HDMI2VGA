@@ -3193,11 +3193,10 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <package name="SLED55NCB">
 <smd name="P$1" x="0" y="0" dx="0.4" dy="0.4" layer="1"/>
 <smd name="P$2" x="1" y="0" dx="0.4" dy="0.4" layer="1"/>
-<wire x1="-0.3" y1="0" x2="-0.3" y2="-0.3" width="0.127" layer="22"/>
-<wire x1="-0.3" y1="-0.3" x2="1.3" y2="-0.3" width="0.127" layer="22"/>
-<wire x1="1.3" y1="-0.3" x2="1.3" y2="0.3" width="0.127" layer="22"/>
-<wire x1="1.3" y1="0.3" x2="-0.3" y2="0.3" width="0.127" layer="22"/>
-<wire x1="-0.3" y1="0.3" x2="-0.3" y2="0" width="0.127" layer="22"/>
+<wire x1="-0.3" y1="-0.3" x2="1.3" y2="-0.3" width="0.127" layer="21"/>
+<wire x1="1.3" y1="-0.3" x2="1.3" y2="0.3" width="0.127" layer="21"/>
+<wire x1="1.3" y1="0.3" x2="-0.3" y2="0.3" width="0.127" layer="21"/>
+<wire x1="-0.3" y1="0.3" x2="-0.3" y2="-0.3" width="0.127" layer="21"/>
 </package>
 </packages>
 <symbols>
