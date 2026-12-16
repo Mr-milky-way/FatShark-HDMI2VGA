@@ -5295,6 +5295,9 @@ design rules under a new name.</description>
 <param name="cfChangeDir" value="25"/>
 </pass>
 </autorouter>
+<groups>
+<board_group name="GND"/>
+</groups>
 <elements>
 <element name="U2" library="adafruit" package="1X09-BIG" value="" x="19.527" y="27.691" smashed="yes" rot="MR0">
 <attribute name="VALUE" x="29.687" y="24.516" size="1.27" layer="28" rot="MR0"/>
@@ -5581,7 +5584,7 @@ design rules under a new name.</description>
 <attribute name="NAME" x="16.087140625" y="1.266696875" size="0.4064" layer="26" rot="MR270"/>
 <attribute name="VALUE" x="17.5558" y="2.112521875" size="0.4064" layer="28" rot="MR270"/>
 </element>
-<element name="J2" library="CON_0527461670_MOL" package="CON_527461670_MOL" value="527461670" x="8.635" y="13.381" smashed="yes">
+<element name="J2" library="CON_0527461670_MOL" package="CON_527461670_MOL" value="" x="8.635" y="13.381" smashed="yes">
 <attribute name="COPYRIGHT" value="Copyright (C) 2026 Ultra Librarian. All rights reserved." x="8.635" y="13.381" size="1.778" layer="27" display="off"/>
 <attribute name="DATASHEET" value="https://www.molex.com/en-us/products/part-detail-pdf/527461670?display=pdf" x="8.635" y="13.381" size="1.778" layer="27" display="off"/>
 <attribute name="DESCRIPTION" value="Easy-On FFC/FPC Connector, 0.50mm Pitch, Slider Series, Right-Angle, Bottom Contact, 2.00mm Height, 16 Circuits, Tin-Bismuth Plating" x="8.635" y="13.381" size="1.778" layer="27" display="off"/>
@@ -5626,16 +5629,11 @@ design rules under a new name.</description>
 <wire x1="24.996178125" y1="5.125221875" x2="24.651775" y2="5.469625" width="0.4064" layer="1"/>
 <wire x1="24.651775" y1="5.469625" x2="24.651775" y2="5.5725125" width="0.4064" layer="1"/>
 <wire x1="6.731221875" y1="5.78081875" x2="2.651759375" y2="9.86028125" width="0.4064" layer="1"/>
-<wire x1="24.44346875" y1="5.78081875" x2="21.13788125" y2="5.78081875" width="0.4064" layer="1"/>
-<wire x1="21.13788125" y1="5.78081875" x2="6.731221875" y2="5.78081875" width="0.4064" layer="1"/>
+<wire x1="24.44346875" y1="5.78081875" x2="21.694140625" y2="5.78081875" width="0.4064" layer="1"/>
+<wire x1="21.694140625" y1="5.78081875" x2="6.731221875" y2="5.78081875" width="0.4064" layer="1"/>
 <wire x1="29.687" y1="27.691" x2="26.741" y2="30.637" width="0.4064" layer="1"/>
 <wire x1="26.741" y1="30.637" x2="20.84" y2="30.637" width="0.4064" layer="1"/>
 <wire x1="8.805" y1="41.169" x2="8.805" y2="39.074" width="0.2032" layer="16"/>
-<wire x1="21.13788125" y1="5.78081875" x2="21.13788125" y2="26.8599875" width="0.4064" layer="1"/>
-<wire x1="21.13788125" y1="26.8599875" x2="20.8224" y2="27.17546875" width="0.4064" layer="1"/>
-<wire x1="20.8224" y1="27.17546875" x2="20.8224" y2="28.20653125" width="0.4064" layer="1"/>
-<wire x1="20.8224" y1="28.20653125" x2="20.84" y2="28.22413125" width="0.4064" layer="1"/>
-<wire x1="20.84" y1="28.22413125" x2="20.84" y2="30.637" width="0.4064" layer="1"/>
 <wire x1="36" y1="5" x2="28.995940625" y2="-2.004059375" width="0.4064" layer="16"/>
 <wire x1="28.995940625" y1="-2.004059375" x2="14.005559375" y2="-2.004059375" width="0.4064" layer="16"/>
 <wire x1="14.005559375" y1="-2.004059375" x2="13.11401875" y2="-1.11251875" width="0.4064" layer="16"/>
@@ -5644,6 +5642,10 @@ design rules under a new name.</description>
 <wire x1="8.805" y1="39.074" x2="1.78254375" y2="32.05154375" width="0.3048" layer="16"/>
 <wire x1="1.78254375" y1="32.05154375" x2="1.78254375" y2="10.77409375" width="0.3048" layer="16"/>
 <wire x1="1.78254375" y1="10.77409375" x2="2.651759375" y2="9.904878125" width="0.3048" layer="16"/>
+<wire x1="29.687" y1="27.691" x2="25.76078125" y2="23.76478125" width="0.4064" layer="1"/>
+<wire x1="25.76078125" y1="23.76478125" x2="24.6646375" y2="23.76478125" width="0.4064" layer="1"/>
+<wire x1="24.6646375" y1="23.76478125" x2="21.694140625" y2="20.794284375" width="0.4064" layer="1"/>
+<wire x1="21.694140625" y1="20.794284375" x2="21.694140625" y2="5.78081875" width="0.4064" layer="1"/>
 </signal>
 <signal name="N$2">
 <contactref element="U2" pad="2"/>
@@ -5760,6 +5762,37 @@ design rules under a new name.</description>
 <wire x1="19.02558125" y1="37.02558125" x2="19.491959375" y2="37.02558125" width="0.2032" layer="1"/>
 <wire x1="28.235" y1="8" x2="28.39211875" y2="7.84288125" width="0.2032" layer="16"/>
 <wire x1="28.39211875" y1="7.84288125" x2="28.39211875" y2="7.4295" width="0.2032" layer="16"/>
+<via x="25.7175" y="6.08838125" extent="1-16" drill="0.2" grouprefs="GND"/>
+<via x="25.709878125" y="7.284721875" extent="1-16" drill="0.2"/>
+<via x="30.274259375" y="7.74191875" extent="1-16" drill="0.2"/>
+<via x="30.98291875" y="10.462259375" extent="1-16" drill="0.2"/>
+<via x="21.32838125" y="33.97758125" extent="1-16" drill="0.2"/>
+<via x="22.151340625" y="33.19271875" extent="1-16" drill="0.2"/>
+<via x="23.61438125" y="32.826959375" extent="1-16" drill="0.2"/>
+<via x="22.18181875" y="34.046159375" extent="1-16" drill="0.2"/>
+<via x="13.997940625" y="34.33571875" extent="1-16" drill="0.2"/>
+<via x="11.1252" y="34.0995" extent="1-16" drill="0.2"/>
+<via x="27.09671875" y="32.826959375" extent="1-16" drill="0.2"/>
+<via x="22.98191875" y="3.6576" extent="1-16" drill="0.2"/>
+<via x="23.7363" y="1.615440625" extent="1-16" drill="0.2"/>
+<via x="23.53818125" y="0.022859375" extent="1-16" drill="0.2"/>
+<via x="30.114240625" y="0.975359375" extent="1-16" drill="0.2"/>
+<via x="32.41548125" y="-1.432559375" extent="1-16" drill="0.2"/>
+<via x="30.8229" y="2.08788125" extent="1-16" drill="0.2"/>
+<via x="33.76421875" y="0.06858125" extent="1-16" drill="0.2"/>
+<via x="24.04871875" y="6.63701875" extent="1-16" drill="0.2"/>
+<via x="24.0792" y="7.642859375" extent="1-16" drill="0.2"/>
+<via x="24.3459" y="12.03198125" extent="1-16" drill="0.2"/>
+<via x="33.23081875" y="9.93648125" extent="1-16" drill="0.2"/>
+<via x="33.0708" y="11.70431875" extent="1-16" drill="0.2"/>
+<via x="30.94481875" y="12.054840625" extent="1-16" drill="0.2"/>
+<via x="28.216859375" y="12.054840625" extent="1-16" drill="0.2"/>
+<via x="26.39568125" y="12.00911875" extent="1-16" drill="0.2"/>
+<via x="14.584678125" y="31.447740625" extent="1-16" drill="0.2"/>
+<via x="16.96211875" y="31.59251875" extent="1-16" drill="0.2"/>
+<via x="20.596859375" y="40.18788125" extent="1-16" drill="0.2"/>
+<via x="28.94838125" y="30.62478125" extent="1-16" drill="0.2"/>
+<via x="16.0782" y="33.2994" extent="1-16" drill="0.2"/>
 </signal>
 <signal name="AUX1">
 <contactref element="U2" pad="4"/>
@@ -5848,16 +5881,17 @@ design rules under a new name.</description>
 <wire x1="10.38500625" y1="17.1533" x2="10.11881875" y2="17.4194875" width="0.2032" layer="1"/>
 <wire x1="10.11881875" y1="21.298440625" x2="3.012440625" y2="28.40481875" width="0.2032" layer="1"/>
 <wire x1="10.11881875" y1="17.4194875" x2="10.11881875" y2="21.298440625" width="0.2032" layer="1"/>
-<wire x1="12.697" y1="39.507" x2="12.697" y2="40.438" width="0.2032" layer="1"/>
-<wire x1="12.697" y1="40.438" x2="13.309" y2="41.05" width="0.2032" layer="1"/>
-<wire x1="12.697" y1="39.507" x2="12.697" y2="39.167059375" width="0.2032" layer="1"/>
-<wire x1="12.697" y1="39.167059375" x2="11.051540625" y2="37.5216" width="0.2032" layer="1"/>
+<wire x1="12.697" y1="39.507" x2="12.697" y2="40.438" width="0.4064" layer="1"/>
+<wire x1="12.697" y1="40.438" x2="13.309" y2="41.05" width="0.4064" layer="1"/>
+<wire x1="12.697" y1="39.507" x2="12.697" y2="39.502340625" width="0.2032" layer="1"/>
+<wire x1="12.697" y1="39.502340625" x2="11.051540625" y2="37.85688125" width="0.4064" layer="1"/>
+<wire x1="11.051540625" y1="37.85688125" x2="11.051540625" y2="37.5216" width="0.4064" layer="1"/>
 <via x="11.051540625" y="37.5216" extent="1-16" drill="0.25"/>
-<wire x1="9.6797875" y1="36.946" x2="3.012440625" y2="30.278653125" width="0.2032" layer="16"/>
-<wire x1="3.012440625" y1="30.278653125" x2="3.012440625" y2="28.40481875" width="0.2032" layer="16"/>
-<wire x1="11.051540625" y1="37.5216" x2="10.475940625" y2="36.946" width="0.2032" layer="16"/>
-<wire x1="10.475940625" y1="36.946" x2="9.6797875" y2="36.946" width="0.2032" layer="16"/>
-<wire x1="11.809" y1="41.05" x2="13.309" y2="41.05" width="0.2032" layer="1"/>
+<wire x1="9.557865625" y1="36.99171875" x2="3.012440625" y2="30.44629375" width="0.254" layer="16"/>
+<wire x1="3.012440625" y1="30.44629375" x2="3.012440625" y2="28.40481875" width="0.4064" layer="16"/>
+<wire x1="11.051540625" y1="37.5216" x2="10.521659375" y2="36.99171875" width="0.254" layer="16"/>
+<wire x1="10.521659375" y1="36.99171875" x2="9.557865625" y2="36.99171875" width="0.254" layer="16"/>
+<wire x1="11.809" y1="41.05" x2="13.309" y2="41.05" width="0.4064" layer="1"/>
 </signal>
 <signal name="VGA_VO">
 <contactref element="C7" pad="1"/>
@@ -5873,9 +5907,9 @@ design rules under a new name.</description>
 <wire x1="10.765" y1="34.992" x2="9.985" y2="34.992" width="0.2032" layer="16"/>
 <wire x1="11.465" y1="35.692" x2="10.785" y2="35.692" width="0.2032" layer="16"/>
 <wire x1="10.785" y1="35.692" x2="9.985" y2="36.492" width="0.2032" layer="16"/>
-<wire x1="9.985" y1="34.992" x2="8.85215625" y2="34.992" width="0.2032" layer="16"/>
-<wire x1="8.85215625" y1="34.992" x2="3.977640625" y2="30.117484375" width="0.2032" layer="16"/>
-<wire x1="3.977640625" y1="30.117484375" x2="3.977640625" y2="28.41498125" width="0.2032" layer="16"/>
+<wire x1="9.985" y1="34.992" x2="8.85215625" y2="34.992" width="0.4064" layer="16"/>
+<wire x1="8.85215625" y1="34.992" x2="3.977640625" y2="30.117484375" width="0.4064" layer="16"/>
+<wire x1="3.977640625" y1="30.117484375" x2="3.977640625" y2="28.41498125" width="0.4064" layer="16"/>
 </signal>
 <signal name="VGA_R">
 <contactref element="L1" pad="2"/>
@@ -6465,12 +6499,12 @@ design rules under a new name.</description>
 <wire x1="33.7394125" y1="31.0572125" x2="31.28771875" y2="28.60551875" width="0.2032" layer="16"/>
 <wire x1="22.1156625" y1="40.71608125" x2="28.92568125" y2="33.9060625" width="0.2032" layer="16"/>
 <wire x1="28.92568125" y1="33.9060625" x2="32.79185" y2="33.9060625" width="0.2032" layer="16"/>
-<via x="24.56688125" y="22.31898125" extent="1-16" drill="0.25"/>
+<via x="24.82088125" y="22.31898125" extent="1-16" drill="0.25"/>
 <wire x1="31.28771875" y1="25.466040625" x2="29.873478125" y2="24.0518" width="0.2032" layer="1"/>
 <wire x1="29.873478125" y1="24.0518" x2="27.99094375" y2="24.0518" width="0.2032" layer="1"/>
-<wire x1="26.258125" y1="22.31898125" x2="24.56688125" y2="22.31898125" width="0.2032" layer="1"/>
+<wire x1="26.258125" y1="22.31898125" x2="24.82088125" y2="22.31898125" width="0.2032" layer="1"/>
 <wire x1="27.99094375" y1="24.0518" x2="26.258125" y2="22.31898125" width="0.2032" layer="1"/>
-<wire x1="24.56688125" y1="22.31898125" x2="23.26998125" y2="22.31898125" width="0.2032" layer="16"/>
+<wire x1="24.82088125" y1="22.31898125" x2="23.26998125" y2="22.31898125" width="0.2032" layer="16"/>
 <wire x1="23.26998125" y1="22.31898125" x2="23.264" y2="22.313" width="0.2032" layer="16"/>
 </signal>
 <signal name="AVCC_DAC">
@@ -6598,4 +6632,11 @@ design rules under a new name.</description>
 </mfgpreviewcolors>
 </board>
 </drawing>
+<compatibility>
+<note version="9.5" severity="warning">
+Since Version 9.5, EAGLE supports persistent groups with
+schematics, and board files. Those persistent groups
+will not be understood (or retained) with this version.
+</note>
+</compatibility>
 </eagle>
