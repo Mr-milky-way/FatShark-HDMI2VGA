@@ -8,7 +8,9 @@ This is a 2 layer PCB made in Eagle (I love my outdated software), It is current
 
 ## CAD
 [PCB](/CAD/pcb.step)
+[PCB SRC](/CAD/pcb_3d.f3d)
 [PCB Stand](/CAD/PCB_STAND.step)
+[PCB Stand SRC](/CAD/PCB_STAND.f3z)
 
 ## Images
 ![Render of PCB](/images/pcb_3d_2026-Dec-27_03-08-54AM-000_CustomizedView15905607930.png)
