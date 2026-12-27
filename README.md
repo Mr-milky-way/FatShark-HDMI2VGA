@@ -6,6 +6,10 @@ The goal of this is to create a viable replacement for the Fatshark HDMI2VGA boa
 ## About the board
 This is a 2 layer PCB made in Eagle (I love my outdated software), It is currently in the prototyping phase, and has not had a successful test run yet.
 
+## CAD
+[PCB](/CAD/pcb.step)
+[PCB Stand](/CAD/PCB_STAND.step)
+
 ## Images
 ![Render of PCB](/images/pcb_3d_2026-Dec-27_03-08-54AM-000_CustomizedView15905607930.png)
 
