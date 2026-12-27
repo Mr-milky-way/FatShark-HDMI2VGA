@@ -3,7 +3,7 @@ title: "Reverse Engineered HDMI2VGA board"
 github: "https://github.com/Mr-milky-way/FatShark-HDMI2VGA/"
 description: "Fatshark has a problem with their headsets: the hdmi to VGA adapter breaks all of the time. I kinda need it to work, so I'm reverse engineering the board and making it (mostly) better."
 created_at: "2026-11-25"
-total_time: "17h 30m"
+total_time: "20h 6m"
 ---
 
 # November 26, 2026: Started on the PCB (and a lot of other stuff)
@@ -271,3 +271,45 @@ The keen eyes among you might notice that `JP1-6` and `JP1-7` are in fact the au
 Oh also made a git repo :)
 
 **Total time spent: 2h 30m**
+
+# December 26, 2026: Final things before ship
+<!-- fabricate:entry 8007 -->
+
+Here is some things I needed to get done before I could ship this
+- Sanity Check
+- FULL GIT REPO
+- Updates to BOM
+- Readme.md
+- CAD files
+
+## Sanity Check
+First up I did a sanity check exporting my schematic as a PDF and sending it out on the slack for a few other people to check. They said it looked good so that passed. :)
+
+---
+## FULL GIT REPO
+### Updates to the BOM and creation of readme
+I went ahead and checked over my BOM to see if I was missing PCB parts and I don't seem to be :). I then went ahead and made my readme which is pretty simpile
+
+![](https://fabricate.hackclub-assets.com/587bd446342033c9b061acb51591ae6c7d2cfe64539d6a80540375ddeb162cb1/image-png/image.png)
+
+### CAD files 
+Now all that I had left was the longest part: The creation of the board and stand in CAD
+
+Now eagle (my PCB software) doesn't have a way to export the board as a step file. I mean it did, but the servers were taken offline so now it doesn't. :( I went ahead and looked for a site that could take Gerber files and make them into a 3d model and I found [pcbtools.eu](https://pcbtools.eu/tool/?go=1).
+
+Now on my first run thru, I fed it the wrong Gerber file, and ended up spending quite some time fixing it up until I realized my mistake. Then I had to run it back with the correct Gerber file.
+
+Although it turned out quite while in my opinion:
+![](https://fabricate.hackclub-assets.com/8339e9cf08fc2ac5994619e2d6b4c1c5b9c2ed21937225774d3a56c9dd30562d/image-png/image.png)
+
+---
+
+Then I just had to make the stand which was pretty easy, just a box with some small little popups to wedge the board into (the same way it's held in the headset).
+
+![](https://fabricate.hackclub-assets.com/86315d5f3cdbd30f16e22f0fad45c046b139d46c0b7069caaa0bf49210fa5f41/image-png/08dea350-30f7-4b70-9554-c28478eeaeb7.PNG)
+
+---
+
+Now it's ready to ship (hopefully) :3
+
+**Total time spent: 2h 36m**
